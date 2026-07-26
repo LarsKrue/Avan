@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AVAN — A Digital CFO Organisation</title>
+<meta name="description" content="How a CFO's expertise becomes usable again. The AVAN story — from fragmented data to continuous financial control.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-story">Skip to story</a>
+
+<!-- ──────────────────────── HEADER ──────────────────────── -->
+<header class="site-header">
+  <div class="site-header__brand">
+    <span class="brand-mark">AVAN</span>
+    <span class="brand-tagline">Digital CFO Organisation</span>
+  </div>
+  <button class="header-timeline-btn" type="button" aria-label="Open timeline" aria-expanded="false" aria-controls="mobile-timeline-sheet">
+    <span class="header-timeline-btn__icon" aria-hidden="true">≡</span>
+    <span class="header-timeline-btn__label">Timeline</span>
+  </button>
+</header>
+
+<!-- ──────────────────────── DESKTOP TIMELINE ──────────────────────── -->
+<nav class="story-timeline" aria-label="Story timeline">
+  <div class="timeline__group">
+    <h3 class="timeline__month">July</h3>
+    <a href="#july-0630" class="timeline__item" data-scene="july-0630">
+      <span class="timeline__time">06:30</span>
+      <span class="timeline__label">Friday's numbers</span>
+    </a>
+    <a href="#july-0800" class="timeline__item" data-scene="july-0800">
+      <span class="timeline__time">08:00</span>
+      <span class="timeline__label">The close</span>
+    </a>
+    <a href="#july-1000" class="timeline__item" data-scene="july-1000">
+      <span class="timeline__time">10:00</span>
+      <span class="timeline__label">Board meeting</span>
+    </a>
+    <a href="#july-1130" class="timeline__item" data-scene="july-1130">
+      <span class="timeline__time">11:30</span>
+      <span class="timeline__label">Liquidity shock</span>
+    </a>
+    <a href="#july-1400" class="timeline__item" data-scene="july-1400">
+      <span class="timeline__time">14:00</span>
+      <span class="timeline__label">ERP conversation</span>
+    </a>
+    <a href="#july-1730" class="timeline__item" data-scene="july-1730">
+      <span class="timeline__time">17:30</span>
+      <span class="timeline__label">Still at work</span>
+    </a>
+  </div>
+  <div class="timeline__group">
+    <h3 class="timeline__month">September</h3>
+    <a href="#workshop" class="timeline__item" data-scene="workshop">
+      <span class="timeline__time">—</span>
+      <span class="timeline__label">Decision workshop</span>
+    </a>
+  </div>
+  <div class="timeline__group">
+    <h3 class="timeline__month">Connect</h3>
+    <a href="#avan-connect" class="timeline__item" data-scene="avan-connect">
+      <span class="timeline__time">Wk 0</span>
+      <span class="timeline__label">AVAN connects</span>
+    </a>
+  </div>
+  <div class="timeline__group">
+    <h3 class="timeline__month">Calibrate</h3>
+    <a href="#avan-calibrate" class="timeline__item" data-scene="avan-calibrate">
+      <span class="timeline__time">Wk 0–6</span>
+      <span class="timeline__label">AVAN prepares itself</span>
+    </a>
+  </div>
+  <div class="timeline__group">
+    <h3 class="timeline__month">Operate</h3>
+    <a href="#operate" class="timeline__item" data-scene="operate">
+      <span class="timeline__time">Wk 6+</span>
+      <span class="timeline__label">Digital CFO org</span>
+    </a>
+    <a href="#change" class="timeline__item" data-scene="change">
+      <span class="timeline__time">—</span>
+      <span class="timeline__label">Change & improvement</span>
+    </a>
+  </div>
+  <div class="timeline__group">
+    <h3 class="timeline__month">January</h3>
+    <a href="#same-tuesday" class="timeline__item" data-scene="same-tuesday">
+      <span class="timeline__time">—</span>
+      <span class="timeline__label">Same Tuesday</span>
+    </a>
+  </div>
+</nav>
+
+<!-- ──────────────────────── MOBILE TIMELINE HEADER ──────────────────────── -->
+<div class="mobile-scene-header" aria-hidden="true">
+  <span class="mobile-scene-header__number">1 / 12</span>
+  <span class="mobile-scene-header__title">Prologue</span>
+  <div class="mobile-scene-header__progress">
+    <div class="mobile-scene-header__progress-bar"></div>
+  </div>
+</div>
+
+<!-- ──────────────────────── MOBILE BOTTOM SHEET ──────────────────────── -->
+<div class="timeline-overlay" hidden></div>
+<div class="timeline-sheet" id="mobile-timeline-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+  <div class="timeline-sheet__handle" aria-hidden="true"></div>
+  <h2 id="sheet-title" class="timeline-sheet__title">Timeline</h2>
+  <nav class="timeline-sheet__nav" aria-label="Full timeline">
+    <a href="#prologue" class="timeline-sheet__link">Prologue</a>
+    <a href="#july-0630" class="timeline-sheet__link">06:30 — Friday's numbers</a>
+    <a href="#july-0800" class="timeline-sheet__link">08:00 — The close</a>
+    <a href="#july-1000" class="timeline-sheet__link">10:00 — Board meeting</a>
+    <a href="#july-1130" class="timeline-sheet__link">11:30 — Liquidity shock</a>
+    <a href="#july-1400" class="timeline-sheet__link">14:00 — ERP conversation</a>
+    <a href="#july-1730" class="timeline-sheet__link">17:30 — Still at work</a>
+    <a href="#workshop" class="timeline-sheet__link">Decision workshop</a>
+    <a href="#avan-connect" class="timeline-sheet__link">AVAN connects</a>
+    <a href="#avan-calibrate" class="timeline-sheet__link">AVAN prepares itself</a>
+    <a href="#operate" class="timeline-sheet__link">Digital CFO organisation</a>
+    <a href="#change" class="timeline-sheet__link">Change & improvement</a>
+    <a href="#same-tuesday" class="timeline-sheet__link">Same Tuesday</a>
+  </nav>
+  <button class="timeline-sheet__close" type="button" aria-label="Close timeline">Close</button>
+</div>
+
+<!-- ──────────────────────── SCROLL PROGRESS BAR ──────────────────────── -->
+<div class="scroll-progress" aria-hidden="true">
+  <div class="scroll-progress__bar"></div>
+</div>
+
+<!-- ════════════════════════ MAIN STORY ════════════════════════ -->
+<main id="main-story">
+
+<!-- ── 01 PROLOGUE ─────────────────────────────────────────── -->
+<section id="prologue" class="scene scene--cinematic" data-scene-index="0" data-scene-title="Prologue" data-scene-chapter="Prologue">
+  <div class="scene__media">
+    <img src="images/andreas-morning.svg" alt="Andreas sitting alone in his office early in the morning, dark cold light" width="1600" height="1000" loading="eager">
+  </div>
+  <div class="scene__overlay"></div>
+  <div class="scene__content scene__content--centered">
+    <p class="scene__eyebrow">Meridian Gruppe · July</p>
+    <h1 class="scene__headline scene__headline--xl">He knows what is happening.</h1>
+    <p class="scene__headline scene__headline--xl scene__headline--muted">He just cannot prove it fast enough.</p>
+    <p class="scene__body scene__body--constrained">Andreas Kessler, CFO. 52 years old. Experienced, strategic, thorough. He knows where margins leak, where liquidity risks build, which processes are broken.</p>
+    <p class="scene__body scene__body--constrained scene__body--muted">But his tools cannot keep up with his judgement.</p>
+  </div>
+</section>
+
+<!-- ── 02 06:30 FRIDAY'S NUMBERS ──────────────────────────── -->
+<section id="july-0630" class="scene scene--cinematic" data-scene-index="1" data-scene-title="Friday's numbers" data-scene-chapter="July">
+  <div class="scene__media">
+    <img src="images/andreas-morning.svg" alt="Andreas opening his laptop in a dark office, Excel dashboard on screen" width="1600" height="1000" loading="lazy">
+  </div>
+  <div class="scene__overlay"></div>
+  <div class="scene__content scene__content--left">
+    <p class="scene__eyebrow">Tuesday · 06:30</p>
+    <h2 class="scene__headline">Friday's numbers</h2>
+    <div class="scene__kpi-row">
+      <div class="kpi">
+        <span class="kpi__label">Data age</span>
+        <span class="kpi__value kpi__value--warning">3 days · 12 hours</span>
+      </div>
+      <div class="kpi">
+        <span class="kpi__label">Liquidity</span>
+        <span class="kpi__value kpi__value--critical">Unknown</span>
+      </div>
+      <div class="kpi">
+        <span class="kpi__label">Forecast</span>
+        <span class="kpi__value kpi__value--muted">Manual consolidation pending</span>
+      </div>
+    </div>
+    <blockquote class="scene__quote">The company operates in real time.<br>Finance does not.</blockquote>
+  </div>
+</section>
+
+<!-- ── 03 08:00 THE CLOSE ──────────────────────────────────── -->
+<section id="july-0800" class="scene scene--split" data-scene-index="2" data-scene-title="The close" data-scene-chapter="July">
+  <div class="scene__media scene__media--split">
+    <img src="images/finance-close.svg" alt="Simone and Lukas working at multiple monitors with Excel and SAP, manual reconciliation" width="1200" height="800" loading="lazy">
+  </div>
+  <div class="scene__content scene__content--split">
+    <p class="scene__eyebrow">Tuesday · 08:00</p>
+    <h2 class="scene__headline">The close</h2>
+    <p class="scene__body">Simone Bauer, Head of Controlling. CFA Level II. The best analyst in the team.</p>
+    <p class="scene__body">She copies data. Reconciles entries. Maintains Excel files. Works constantly in the close.</p>
+    <div class="scene__stats">
+      <div class="stat"><span class="stat__value">6.4–7</span><span class="stat__label">Close days</span></div>
+      <div class="stat"><span class="stat__value">20–50h</span><span class="stat__label">Monthly reconciliation</span></div>
+      <div class="stat"><span class="stat__value">40–60%</span><span class="stat__label">Time on data collection</span></div>
+    </div>
+    <blockquote class="scene__quote">"I did not study finance to copy Excel tables."</blockquote>
+    <p class="scene__body scene__body--muted">— Simone Bauer, Head of Controlling</p>
+    <p class="scene__body">Finance has talent. But the system turns talent into manual capacity.</p>
+  </div>
+</section>
+
+<!-- ── 04 10:00 BOARD MEETING ──────────────────────────────── -->
+<section id="july-1000" class="scene scene--split scene--split-reverse" data-scene-index="3" data-scene-title="Board meeting" data-scene-chapter="July">
+  <div class="scene__media scene__media--split">
+    <img src="images/board-meeting.svg" alt="Board meeting with Andreas presenting to the CEO and COO" width="1200" height="800" loading="lazy">
+  </div>
+  <div class="scene__content scene__content--split">
+    <p class="scene__eyebrow">Tuesday · 10:00</p>
+    <h2 class="scene__headline">Board meeting</h2>
+    <p class="scene__body">Reiner Hofmann, CEO. Pragmatic, decision-oriented.</p>
+    <blockquote class="scene__quote scene__quote--dialog">
+      "Should we adjust the product portfolio?"
+    </blockquote>
+    <p class="scene__body">Andreas knows the probable answer. But a solid root-cause analysis takes two weeks.</p>
+    <blockquote class="scene__quote scene__quote--dialog">
+      "I will prepare a detailed analysis."
+    </blockquote>
+    <p class="scene__body scene__body--muted">Reiner does not need another report. He needs a recommendation.</p>
+  </div>
+</section>
+
+<!-- ── 05 11:30 LIQUIDITY SHOCK ────────────────────────────── -->
+<section id="july-1130" class="scene scene--splash" data-scene-index="4" data-scene-title="Liquidity shock" data-scene-chapter="July">
+  <div class="scene__content scene__content--splash">
+    <p class="scene__eyebrow scene__eyebrow--critical">Tuesday · 11:30</p>
+    <p class="splash__label">Unexpected cash exposure</p>
+    <p class="splash__number">€1,200,000</p>
+    <div class="splash__detail">
+      <div class="splash__detail-row">
+        <span class="splash__detail-label">Detected</span>
+        <span class="splash__detail-value">Today</span>
+      </div>
+      <div class="splash__detail-row">
+        <span class="splash__detail-label">Potentially detectable</span>
+        <span class="splash__detail-value splash__detail-value--accent">14 days earlier</span>
+      </div>
+    </div>
+    <p class="scene__body scene__body--constrained scene__body--muted">The financial cost is manageable. The loss of trust is not.</p>
+  </div>
+</section>
+
+<!-- ── 06 14:00 ERP CONVERSATION ───────────────────────────── -->
+<section id="july-1400" class="scene scene--split" data-scene-index="5" data-scene-title="ERP conversation" data-scene-chapter="July">
+  <div class="scene__media scene__media--split">
+    <img src="images/decision-workshop.svg" alt="Frank and Andreas discussing ERP migration options in a conference room" width="1200" height="800" loading="lazy">
+  </div>
+  <div class="scene__content scene__content--split">
+    <p class="scene__eyebrow">Tuesday · 14:00</p>
+    <h2 class="scene__headline">The S/4HANA promise</h2>
+    <div class="erp-promise">
+      <div class="erp-promise__item">3 waves</div>
+      <div class="erp-promise__item">18 months</div>
+      <div class="erp-promise__item">€3–5M</div>
+      <div class="erp-promise__item">Integrated processes</div>
+      <div class="erp-promise__item">Real-time reporting</div>
+      <div class="erp-promise__item">AI-ready foundation</div>
+    </div>
+
+    <div class="erp-tradeoffs" data-reveal-group>
+      <h3 class="erp-tradeoffs__heading" data-reveal-item>Trade-offs</h3>
+      <div class="erp-tradeoff" data-reveal-item style="--reveal-delay: 0s">
+        <span class="erp-tradeoff__label">Organisational load</span>
+        <span class="erp-tradeoff__value erp-tradeoff__value--high">Very high</span>
+      </div>
+      <div class="erp-tradeoff" data-reveal-item style="--reveal-delay: 0.08s">
+        <span class="erp-tradeoff__label">Reversibility</span>
+        <span class="erp-tradeoff__value erp-tradeoff__value--high">Low</span>
+      </div>
+      <div class="erp-tradeoff" data-reveal-item style="--reveal-delay: 0.16s">
+        <span class="erp-tradeoff__label">Time to value</span>
+        <span class="erp-tradeoff__value erp-tradeoff__value--high">Long</span>
+      </div>
+      <div class="erp-tradeoff" data-reveal-item style="--reveal-delay: 0.24s">
+        <span class="erp-tradeoff__label">Business continuity risk</span>
+        <span class="erp-tradeoff__value erp-tradeoff__value--high">High</span>
+      </div>
+      <div class="erp-tradeoff" data-reveal-item style="--reveal-delay: 0.32s">
+        <span class="erp-tradeoff__label">Cloud pressure</span>
+        <span class="erp-tradeoff__value erp-tradeoff__value--medium">Feels forced</span>
+      </div>
+      <div class="erp-tradeoff" data-reveal-item style="--reveal-delay: 0.40s">
+        <span class="erp-tradeoff__label">Data sovereignty</span>
+        <span class="erp-tradeoff__value erp-tradeoff__value--high">Data leaves perimeter</span>
+      </div>
+      <div class="erp-tradeoff" data-reveal-item style="--reveal-delay: 0.48s">
+        <span class="erp-tradeoff__label">Cost predictability</span>
+        <span class="erp-tradeoff__value erp-tradeoff__value--medium">Low</span>
+      </div>
+      <div class="erp-tradeoff" data-reveal-item style="--reveal-delay: 0.56s">
+        <span class="erp-tradeoff__label">Future API & consumption costs</span>
+        <span class="erp-tradeoff__value erp-tradeoff__value--medium">Hard to forecast</span>
+      </div>
+    </div>
+
+    <blockquote class="scene__quote">The promise is attractive. But Meridian would have to reorganise around the tool.</blockquote>
+
+    <div class="erp-saas-rebuttal" data-reveal-item style="--reveal-delay: 0.64s">
+      <p class="scene__body scene__body--muted">A modern FP&amp;A tool is demoed. Andreas asks: "Where does the data come from?"</p>
+      <p class="scene__body scene__body--muted">"From your ERP."</p>
+      <p class="scene__body">A sophisticated interface does not repair a fragmented foundation.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── 06b 17:30 STILL AT WORK ──────────────────────────────── -->
+<section id="july-1730" class="scene scene--cinematic" data-scene-index="6" data-scene-title="Still at work" data-scene-chapter="July">
+  <div class="scene__media">
+    <img src="images/andreas-still-at-work.svg" alt="Andreas sitting alone in his dark office at 17:30, Excel still on screen" width="1600" height="1000" loading="lazy">
+  </div>
+  <div class="scene__overlay"></div>
+  <div class="scene__content scene__content--left">
+    <p class="scene__eyebrow">Tuesday · 17:30</p>
+    <h2 class="scene__headline">No end of day.</h2>
+    <p class="scene__body scene__body--constrained">Andreas sits in his office. The Excel file is still on the screen.</p>
+    <p class="scene__body scene__body--constrained scene__body--muted">The dashboard he built to steer the company has become its archaeology.</p>
+    <blockquote class="scene__quote">He became CFO to shape the company.<br>Instead, he is reconstructing its past.</blockquote>
+    <p class="scene__body scene__body--constrained scene__body--muted">Exhaustion. Self-doubt. A growing distance from the role he once chose.</p>
+  </div>
+</section>
+
+<!-- ── 07 DECISION WORKSHOP ────────────────────────────────── -->
+<section id="workshop" class="scene scene--cinematic" data-scene-index="7" data-scene-title="Decision workshop" data-scene-chapter="September">
+  <div class="scene__media">
+    <img src="images/coffee-break.svg" alt="Andreas and Reiner standing at a window during a coffee break" width="1600" height="1000" loading="lazy">
+  </div>
+  <div class="scene__overlay"></div>
+  <div class="scene__content scene__content--centered">
+    <p class="scene__eyebrow">September — Decision Workshop</p>
+    <h2 class="scene__headline">Three options. All structurally flawed.</h2>
+
+    <div class="options-grid" data-reveal-group>
+      <div class="option-card" data-reveal-item style="--reveal-delay: 0s">
+        <h3 class="option-card__title">ERP Transformation</h3>
+        <p class="option-card__desc">Integrated, real-time, AI-ready — but high disruption, low reversibility, external data dependency, unclear long-term cost.</p>
+        <p class="option-card__verdict">It is a long-term dependency decision.</p>
+      </div>
+      <div class="option-card" data-reveal-item style="--reveal-delay: 0.12s">
+        <h3 class="option-card__title">SaaS AI Tool</h3>
+        <p class="option-card__desc">Fast start, modern interface — but another data model, another silo, incomplete data foundation.</p>
+        <p class="option-card__verdict">"Then we have another platform, another model and another silo."</p>
+      </div>
+      <div class="option-card" data-reveal-item style="--reveal-delay: 0.24s">
+        <h3 class="option-card__title">More Personnel</h3>
+        <p class="option-card__desc">Additional capacity — but manual collection unchanged, reconciliation unchanged, structural issue unchanged.</p>
+        <p class="option-card__verdict">"In production, we connected the machines. We did not add more people to watch them."</p>
+      </div>
+    </div>
+
+    <div class="coffee-break" data-reveal-item style="--reveal-delay: 0.36s">
+      <blockquote class="scene__quote scene__quote--large">
+        "I know you are good. But I need answers. You need new tools. Now.<br>I trust you. But do not disappoint me."
+      </blockquote>
+      <p class="scene__body scene__body--muted">— Reiner Hofmann, CEO</p>
+    </div>
+
+    <p class="scene__body">It was no longer a recommendation. It was a deadline.</p>
+  </div>
+</section>
+
+<!-- ── 08 AVAN CONNECTS ────────────────────────────────────── -->
+<section id="avan-connect" class="scene scene--cinematic" data-scene-index="8" data-scene-chapter="Connect">
+  <div class="scene__media">
+    <img src="images/server-room.svg" alt="A 2HE server being installed into a rack in a clean server room" width="1600" height="1000" loading="lazy">
+  </div>
+  <div class="scene__overlay"></div>
+  <div class="scene__content scene__content--centered">
+    <p class="scene__eyebrow">Connect · Week 0</p>
+    <h2 class="scene__headline">A 2HE appliance. On-premise.</h2>
+    <p class="scene__body scene__body--constrained">Not a cloud migration. Not a platform subscription. A physical server in your rack.</p>
+
+    <div class="security-grid">
+      <div class="security-item">
+        <span class="security-item__icon" aria-hidden="true">🔍</span>
+        <span class="security-item__label">Read-only access</span>
+        <span class="security-item__desc">AVAN cannot change source systems</span>
+      </div>
+      <div class="security-item">
+        <span class="security-item__icon" aria-hidden="true">🏠</span>
+        <span class="security-item__label">On-premise</span>
+        <span class="security-item__desc">Financial data does not leave the company</span>
+      </div>
+      <div class="security-item">
+        <span class="security-item__icon" aria-hidden="true">🚫</span>
+        <span class="security-item__label">No migration</span>
+        <span class="security-item__desc">Existing systems continue operating</span>
+      </div>
+      <div class="security-item">
+        <span class="security-item__icon" aria-hidden="true">⚙</span>
+        <span class="security-item__label">No interruption</span>
+        <span class="security-item__desc">Business processes remain unchanged</span>
+      </div>
+    </div>
+
+    <div class="system-diagram">
+      <div class="system-diagram__sources">
+        <span class="system-node">SAP ECC</span>
+        <span class="system-node">DATEV</span>
+        <span class="system-node">Bank / EBICS</span>
+        <span class="system-node">CRM</span>
+        <span class="system-node">Access</span>
+        <span class="system-node">Excel</span>
+      </div>
+      <div class="system-diagram__connector" aria-hidden="true">
+        <span class="connector-line"></span>
+      </div>
+      <div class="system-diagram__target">
+        <span class="system-node system-node--avan">AVAN</span>
+      </div>
+    </div>
+
+    <p class="scene__body">Connected. Now AVAN begins to understand Meridian.</p>
+  </div>
+</section>
+
+<!-- ── 09 AVAN PREPARES ITSELF ─────────────────────────────── -->
+<section id="avan-calibrate" class="scene scene--full" data-scene-index="9" data-scene-chapter="Calibrate">
+  <div class="scene__content scene__content--wide">
+    <p class="scene__eyebrow">Calibrate · Weeks 0–6</p>
+    <h2 class="scene__headline">Six weeks of system preparation. Ninety minutes of CFO time.</h2>
+    <p class="scene__body scene__body--constrained">Like a construction crew that builds the foundation — and leaves once the structure stands.</p>
+
+    <h3 class="subheading">Temporary Setup Crew</h3>
+    <div class="agent-grid agent-grid--setup">
+      <div class="agent-card agent-card--temporary">
+        <div class="agent-card__header">
+          <span class="agent-card__name">Docking</span>
+          <span class="agent-card__week">Wk 0–2</span>
+        </div>
+        <p class="agent-card__desc">Systems detected, interfaces verified, data spaces mapped.</p>
+        <div class="agent-card__stat">
+          <span class="agent-card__stat-label">Systems</span>
+          <span class="agent-card__stat-value">6</span>
+        </div>
+        <div class="agent-card__stat">
+          <span class="agent-card__stat-label">Write permissions</span>
+          <span class="agent-card__stat-value">0</span>
+        </div>
+      </div>
+
+      <div class="agent-card agent-card--temporary">
+        <div class="agent-card__header">
+          <span class="agent-card__name">Mapping</span>
+          <span class="agent-card__week">Wk 1–3</span>
+        </div>
+        <p class="agent-card__desc">Heterogeneous formats harmonised into a unified financial reality.</p>
+        <div class="agent-card__stat">
+          <span class="agent-card__stat-label">Unified</span>
+          <span class="agent-card__stat-value">✓</span>
+        </div>
+      </div>
+
+      <div class="agent-card agent-card--temporary">
+        <div class="agent-card__header">
+          <span class="agent-card__name">Documents</span>
+          <span class="agent-card__week">Wk 2–4</span>
+        </div>
+        <p class="agent-card__desc">Process manuals, work instructions, approval rules extracted and structured.</p>
+      </div>
+
+      <div class="agent-card agent-card--temporary">
+        <div class="agent-card__header">
+          <span class="agent-card__name">Interviews</span>
+          <span class="agent-card__week">Wk 2–4</span>
+        </div>
+        <p class="agent-card__desc">Three evidence layers: system data, documentation, and the real process.</p>
+        <blockquote class="agent-card__quote">AVAN does not assume the documented process is the real process. It proves the difference.</blockquote>
+      </div>
+
+      <div class="agent-card agent-card--temporary">
+        <div class="agent-card__header">
+          <span class="agent-card__name">Calibration</span>
+          <span class="agent-card__week">Wk 3–6</span>
+        </div>
+        <p class="agent-card__desc">KPIs, target bands, alert thresholds, escalation logic, approval rules.</p>
+        <div class="agent-card__stat">
+          <span class="agent-card__stat-label">DSO target band</span>
+          <span class="agent-card__stat-value">35–42 days</span>
+        </div>
+        <div class="agent-card__stat">
+          <span class="agent-card__stat-label">Margin drift alert</span>
+          <span class="agent-card__stat-value">&gt;1.5 pp</span>
+        </div>
+        <div class="agent-card__stat">
+          <span class="agent-card__stat-label">CFO contribution</span>
+          <span class="agent-card__stat-value">90 min</span>
+        </div>
+      </div>
+
+      <div class="agent-card agent-card--temporary">
+        <div class="agent-card__header">
+          <span class="agent-card__name">Baseline</span>
+          <span class="agent-card__week">Wk 4–6</span>
+        </div>
+        <p class="agent-card__desc">Probe monthly close, compare with existing Excel numbers, explain deviations.</p>
+        <div class="agent-card__baseline-diff">
+          <div class="baseline-row">
+            <span class="baseline-row__label">Excel liquidity</span>
+            <span class="baseline-row__value">€8.42M</span>
+          </div>
+          <div class="baseline-row">
+            <span class="baseline-row__label">AVAN baseline</span>
+            <span class="baseline-row__value baseline-row__value--accent">€8.19M</span>
+          </div>
+          <div class="baseline-row">
+            <span class="baseline-row__label">Difference</span>
+            <span class="baseline-row__value baseline-row__value--warning">€230,000</span>
+          </div>
+          <div class="baseline-row">
+            <span class="baseline-row__label">Root cause</span>
+            <span class="baseline-row__value">Missing intercompany settlement</span>
+          </div>
+        </div>
+        <p class="agent-card__desc scene__body--muted">AVAN does not hide discrepancies. It explains them.</p>
+      </div>
+    </div>
+
+    <div class="phase-handoff">
+      <span class="phase-handoff__arrow" aria-hidden="true">↓</span>
+      <p class="phase-handoff__text">Setup crew leaves. Permanent organisation takes over.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── 10 DIGITAL CFO ORGANISATION ─────────────────────────── -->
+<section id="operate" class="scene scene--full" data-scene-index="10" data-scene-chapter="Operate">
+  <div class="scene__content scene__content--wide">
+    <p class="scene__eyebrow">Operate · From week 6</p>
+    <h2 class="scene__headline">The digital CFO organisation</h2>
+    <p class="scene__body scene__body--constrained">AVAN does not replace the Finance team. It operates alongside its people.</p>
+
+    <div class="agent-org">
+      <div class="agent-cluster">
+        <h3 class="agent-cluster__title">Chief Agent</h3>
+        <p class="agent-cluster__desc">Daily CFO Command Brief — KPIs, alerts, priorities, recommendations, approvals, active changes.</p>
+      </div>
+
+      <div class="agent-org__middle">
+        <div class="agent-cluster">
+          <h3 class="agent-cluster__title">Performance</h3>
+          <ul class="agent-list">
+            <li>Reporting — Live P&amp;L, cashflow, KPI dashboard</li>
+            <li>Benchmark — Internal &amp; external comparison</li>
+            <li>External Reporting — HGB, IFRS, audit prep</li>
+          </ul>
+        </div>
+        <div class="agent-cluster">
+          <h3 class="agent-cluster__title">Planning</h3>
+          <ul class="agent-list">
+            <li>Forecast — 90-day liquidity, scenarios</li>
+            <li>Budget — Rolling forecast, what-if</li>
+          </ul>
+        </div>
+        <div class="agent-cluster">
+          <h3 class="agent-cluster__title">Risk &amp; Control</h3>
+          <ul class="agent-list">
+            <li>Anomaly — DSO/DPO drift, margin deviation</li>
+            <li>Trust — Audit trail, source evidence</li>
+          </ul>
+        </div>
+        <div class="agent-cluster">
+          <h3 class="agent-cluster__title">Improvement &amp; Change</h3>
+          <ul class="agent-list">
+            <li>Improvement — Root cause, measures</li>
+            <li>Enablement — Training, walkthroughs</li>
+            <li>Change Control Tower — Rollout, adoption</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="ai-boundary">
+      <h3 class="subheading">AI and deterministic logic</h3>
+      <div class="ai-boundary__row">
+        <div class="ai-boundary__col">
+          <span class="ai-boundary__label ai-boundary__label--ai">AI supports</span>
+          <ul class="ai-boundary__list">
+            <li>Document extraction</li>
+            <li>Interview structuring</li>
+            <li>Classification suggestions</li>
+            <li>Explanation texts</li>
+            <li>Training material</li>
+          </ul>
+        </div>
+        <div class="ai-boundary__col">
+          <span class="ai-boundary__label ai-boundary__label--det">Deterministic</span>
+          <ul class="ai-boundary__list">
+            <li>Financial calculations</li>
+            <li>KPI computation</li>
+            <li>Data harmonisation</li>
+            <li>Target band checks</li>
+            <li>Audit trails</li>
+          </ul>
+        </div>
+      </div>
+      <blockquote class="scene__quote">AI interprets. Deterministic logic calculates. Humans decide.</blockquote>
+      <div class="ai-norules">
+        <span class="ai-norule">Autonomous ERP booking — No</span>
+        <span class="ai-norule">Unverified calculations — No</span>
+        <span class="ai-norule">Autonomous strategic decisions — No</span>
+        <span class="ai-norule">Untraceable output — No</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── 11 CHANGE & CONTINUOUS IMPROVEMENT ──────────────────── -->
+<section id="change" class="scene scene--full" data-scene-index="11" data-scene-chapter="Operate">
+  <div class="scene__content scene__content--wide">
+    <p class="scene__eyebrow">Continuous improvement</p>
+    <h2 class="scene__headline">AVAN does not only identify what should change.</h2>
+    <p class="scene__headline scene__headline--muted">It helps the organisation make the change — and proves whether it worked.</p>
+
+    <div class="change-example">
+      <h3 class="subheading">Example — Cash Application, BU South</h3>
+      <div class="change-example__stats">
+        <div class="change-stat">
+          <span class="change-stat__label">Current performance</span>
+          <span class="change-stat__value">2.5 days</span>
+        </div>
+        <div class="change-stat">
+          <span class="change-stat__label">Target band</span>
+          <span class="change-stat__value change-stat__value--accent">0.5–1.0 days</span>
+        </div>
+        <div class="change-stat">
+          <span class="change-stat__label">Annual value</span>
+          <span class="change-stat__value">€18,000</span>
+        </div>
+        <div class="change-stat">
+          <span class="change-stat__label">Payback</span>
+          <span class="change-stat__value">&lt;4 months</span>
+        </div>
+        <div class="change-stat">
+          <span class="change-stat__label">Root cause</span>
+          <span class="change-stat__value change-stat__value--small">Weekly batch processing</span>
+        </div>
+      </div>
+
+      <div class="change-flow">
+        <div class="change-flow__step">
+          <span class="change-flow__num">1</span>
+          <span class="change-flow__label">Improvement identified</span>
+        </div>
+        <span class="change-flow__arrow" aria-hidden="true">↓</span>
+        <div class="change-flow__step">
+          <span class="change-flow__num">2</span>
+          <span class="change-flow__label">Human approval</span>
+        </div>
+        <span class="change-flow__arrow" aria-hidden="true">↓</span>
+        <div class="change-flow__step">
+          <span class="change-flow__num">3</span>
+          <span class="change-flow__label">Training created</span>
+        </div>
+        <span class="change-flow__arrow" aria-hidden="true">↓</span>
+        <div class="change-flow__step">
+          <span class="change-flow__num">4</span>
+          <span class="change-flow__label">Rollout</span>
+        </div>
+        <span class="change-flow__arrow" aria-hidden="true">↓</span>
+        <div class="change-flow__step">
+          <span class="change-flow__num">5</span>
+          <span class="change-flow__label">Adoption measured</span>
+        </div>
+        <span class="change-flow__arrow" aria-hidden="true">↓</span>
+        <div class="change-flow__step change-flow__step--final">
+          <span class="change-flow__num">6</span>
+          <span class="change-flow__label">Target band achieved</span>
+        </div>
+      </div>
+
+      <div class="change-status">
+        <div class="change-status__row">
+          <span class="change-status__label">Status</span>
+          <span class="change-status__value">In rollout</span>
+        </div>
+        <div class="change-status__row">
+          <span class="change-status__label">Affected employees</span>
+          <span class="change-status__value">8</span>
+        </div>
+        <div class="change-status__row">
+          <span class="change-status__label">Training completed</span>
+          <span class="change-status__value">6 / 8</span>
+        </div>
+        <div class="change-status__row">
+          <span class="change-status__label">Adoption</span>
+          <span class="change-status__value change-status__value--accent">78%</span>
+        </div>
+        <div class="change-status__row">
+          <span class="change-status__label">Current KPI</span>
+          <span class="change-status__value">1.4 days</span>
+        </div>
+      </div>
+
+      <div class="change-measurement">
+        <div class="change-measurement__item">
+          <span class="change-measurement__day">Day 14</span>
+          <span class="change-measurement__label">Adoption</span>
+        </div>
+        <div class="change-measurement__item">
+          <span class="change-measurement__day">Day 30</span>
+          <span class="change-measurement__label">KPI effect</span>
+        </div>
+        <div class="change-measurement__item">
+          <span class="change-measurement__day">Day 60</span>
+          <span class="change-measurement__label">Target band reached</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ci-cycle">
+      <h3 class="subheading">Continuous improvement cycle</h3>
+      <ol class="ci-cycle__list" aria-label="Continuous improvement steps">
+        <li class="ci-cycle__item"><span class="ci-cycle__num">1</span> Observe</li>
+        <li class="ci-cycle__item"><span class="ci-cycle__num">2</span> Compare</li>
+        <li class="ci-cycle__item"><span class="ci-cycle__num">3</span> Diagnose</li>
+        <li class="ci-cycle__item"><span class="ci-cycle__num">4</span> Quantify</li>
+        <li class="ci-cycle__item"><span class="ci-cycle__num">5</span> Approve</li>
+        <li class="ci-cycle__item"><span class="ci-cycle__num">6</span> Enable</li>
+        <li class="ci-cycle__item"><span class="ci-cycle__num">7</span> Measure</li>
+        <li class="ci-cycle__item"><span class="ci-cycle__num">8</span> Stabilise</li>
+      </ol>
+      <div class="ci-protections">
+        <span class="ci-protection">Max 3 active changes per BU</span>
+        <span class="ci-protection">Month-end blackout enabled</span>
+        <span class="ci-protection">Local capacity monitored</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── 12 SAME TUESDAY ─────────────────────────────────────── -->
+<section id="same-tuesday" class="scene scene--before-after" data-scene-index="12" data-scene-chapter="January">
+  <div class="scene__content scene__content--wide">
+    <p class="scene__eyebrow">January — Same Tuesday</p>
+    <h2 class="scene__headline">Same person. Same weekday. Same times.</h2>
+    <p class="scene__headline scene__headline--muted">Different reality.</p>
+
+    <div class="before-after-grid">
+      <!-- Header -->
+      <div class="ba-header ba-header--without">Without AVAN</div>
+      <div class="ba-header ba-header--time">Time</div>
+      <div class="ba-header ba-header--with">With AVAN</div>
+
+      <!-- 06:30 -->
+      <div class="ba-cell ba-cell--without">
+        <span class="ba-cell__title">Friday data</span>
+        <span class="ba-cell__desc">Excel from Friday. Liquidity unknown.</span>
+      </div>
+      <div class="ba-cell ba-cell--time">06:30</div>
+      <div class="ba-cell ba-cell--with">
+        <span class="ba-cell__title">Live briefing</span>
+        <span class="ba-cell__desc">Liquidity stable · DSO yellow · Margin drift BU South</span>
+      </div>
+
+      <!-- 08:00 -->
+      <div class="ba-cell ba-cell--without">
+        <span class="ba-cell__title">Manual close</span>
+        <span class="ba-cell__desc">Simone copies data. 6.4–7 day close.</span>
+      </div>
+      <div class="ba-cell ba-cell--time">08:00</div>
+      <div class="ba-cell ba-cell--with">
+        <span class="ba-cell__title">Automated reconciliation</span>
+        <span class="ba-cell__desc">Close day 3. Source traceability complete.</span>
+      </div>
+
+      <!-- 10:00 -->
+      <div class="ba-cell ba-cell--without">
+        <span class="ba-cell__title">"I will prepare an analysis."</span>
+        <span class="ba-cell__desc">Two-week delay for root-cause work.</span>
+      </div>
+      <div class="ba-cell ba-cell--time">10:00</div>
+      <div class="ba-cell ba-cell--with">
+        <span class="ba-cell__title">Recommendation</span>
+        <span class="ba-cell__desc">"Three drivers explain 82% of the margin decline."</span>
+      </div>
+
+      <!-- 11:30 -->
+      <div class="ba-cell ba-cell--without">
+        <span class="ba-cell__title">Cash shock · €1.2M</span>
+        <span class="ba-cell__desc">Detected today.</span>
+      </div>
+      <div class="ba-cell ba-cell--time">11:30</div>
+      <div class="ba-cell ba-cell--with">
+        <span class="ba-cell__title">Risk prevented</span>
+        <span class="ba-cell__desc">Alert issued 14 days earlier. Customer contacted. Incident avoided.</span>
+      </div>
+
+      <!-- 13:00 -->
+      <div class="ba-cell ba-cell--without">
+        <span class="ba-cell__title">No improvement queue</span>
+        <span class="ba-cell__desc">Workshop marathons. Action lists without impact tracking.</span>
+      </div>
+      <div class="ba-cell ba-cell--time">13:00</div>
+      <div class="ba-cell ba-cell--with">
+        <span class="ba-cell__title">Improvement approved</span>
+        <span class="ba-cell__desc">Cash Application BU South · Payback &lt;4 months · Confidence high.</span>
+      </div>
+
+      <!-- 17:15 -->
+      <div class="ba-cell ba-cell--without">
+        <span class="ba-cell__title">Still working</span>
+        <span class="ba-cell__desc">Excel on screen. Self-doubt.</span>
+      </div>
+      <div class="ba-cell ba-cell--time">17:15</div>
+      <div class="ba-cell ba-cell--with">
+        <span class="ba-cell__title ba-cell__title--accent">Going home</span>
+        <span class="ba-cell__desc">"You are home early." — "It was a good day."</span>
+      </div>
+    </div>
+
+    <div class="team-transform">
+      <div class="team-transform__person">
+        <span class="team-transform__name">Simone</span>
+        <span class="team-transform__before">Underused — copies data</span>
+        <span class="team-transform__arrow" aria-hidden="true">→</span>
+        <span class="team-transform__after">Builds strategic scenarios</span>
+      </div>
+      <div class="team-transform__person">
+        <span class="team-transform__name">Lukas</span>
+        <span class="team-transform__before">Preparing to leave</span>
+        <span class="team-transform__arrow" aria-hidden="true">→</span>
+        <span class="team-transform__after">Deploys analytical workflows</span>
+      </div>
+      <div class="team-transform__person">
+        <span class="team-transform__name">Thomas</span>
+        <span class="team-transform__before">Single point of failure</span>
+        <span class="team-transform__arrow" aria-hidden="true">→</span>
+        <span class="team-transform__after">Knowledge secured</span>
+      </div>
+    </div>
+
+    <div class="closing-message">
+      <blockquote class="scene__quote scene__quote--large">
+        The CFO did not become more capable.<br>
+        His organisation finally made his capability usable.
+      </blockquote>
+
+      <div class="closing-transforms">
+        <div class="closing-transform">
+          <span class="closing-transform__from">Data collection</span>
+          <span class="closing-transform__arrow" aria-hidden="true">→</span>
+          <span class="closing-transform__to">Financial control</span>
+        </div>
+        <div class="closing-transform">
+          <span class="closing-transform__from">Reacting</span>
+          <span class="closing-transform__arrow" aria-hidden="true">→</span>
+          <span class="closing-transform__to">Anticipating</span>
+        </div>
+        <div class="closing-transform">
+          <span class="closing-transform__from">Transformation projects</span>
+          <span class="closing-transform__arrow" aria-hidden="true">→</span>
+          <span class="closing-transform__to">Continuous improvement</span>
+        </div>
+      </div>
+
+      <p class="closing-positioning">
+        AVAN is not another finance dashboard.<br>
+        It is not an AI interface.<br>
+        It is not an ERP replacement.<br>
+        It is not a consulting project.<br>
+        <strong>It is a digital CFO organisation</strong> that prepares itself for the company, operates alongside its people, and continuously improves how the company performs.
+      </p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ──────────────────────── FOOTER ──────────────────────── -->
+<footer class="site-footer">
+  <p class="site-footer__text">AVAN — Digital CFO Organisation</p>
+  <p class="site-footer__sub">Meridian Gruppe · Conceptual prototype</p>
+</footer>
+
+<script src="story.js" defer></script>
+</body>
+</html>

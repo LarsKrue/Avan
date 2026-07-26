@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0b0d"/>
+      <stop offset="50%" stop-color="#121216"/>
+      <stop offset="100%" stop-color="#050506"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect x="40" y="40" width="1520" height="920" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1" rx="8"/>
+  <circle cx="800" cy="380" r="70" fill="none" stroke="rgba(6,182,212,0.15)" stroke-width="2"/>
+  <text x="800" y="480" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="26" fill="#96969f" opacity="0.6">Calibration · Agent setup phase </text>
+  <text x="800" y="520" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#96969f" opacity="0.4"> Screens · data streams · weeks 0-6 </text>
+  <text x="800" y="545" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#96969f" opacity="0.3"> calibration.webp</text>
+  <text x="800" y="585" text-anchor="middle" font-family="monospace" font-size="12" fill="#06b6d4" opacity="0.35">calibration.webp</text>
+</svg>
